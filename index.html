@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alias Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <img
+      src="Elba logo.png"
+      alt="Elba Logo"
+      style="
+        position: fixed;
+        top: 16px;
+        left: 16px;
+        max-width: 280px;
+        filter: drop-shadow(0 0 8px rgba(158, 30, 51, 0.5))
+          drop-shadow(0 0 20px rgba(158, 30, 51, 0.25));
+      "
+    />
+
+    <h1>Alias</h1>
+
+    <div class="cards-row">
+      <!-- Adjektiivit -->
+      <div class="card-col">
+        <h2>Adjektiivit</h2>
+        <div class="card-scene">
+          <div id="word-box-a" class="word-box">
+            <span id="word-a">Paina seuraava</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Substantiivit -->
+      <div class="card-col">
+        <h2>Substantiivit</h2>
+        <div class="card-scene">
+          <div id="word-box-s" class="word-box">
+            <span id="word-s">Paina seuraava</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row">
+      <button class="btn btn-next" onclick="nextBoth()">Seuraava</button>
+      <button class="btn btn-new-game" onclick="newGame()">Uusi peli</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
